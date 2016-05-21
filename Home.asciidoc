@@ -1,0 +1,32 @@
+    ----------------------------------------------------------------
+    a1 | a2 | a3 | a4 | ... | F1 | F2 | F3 | ... | F | F ^ Fu | Sy |
+    ----------------------------------------------------------------
+
+
+
+      Fu |------------|  Fy
+    -----|    RW      |------
+         |------------|
+
+
+Własności wejściowe (au): +
+a1 - odpowiedzi na tablicę 1 +
+a2 - odpowiedzi na tablice 2-21 +
+a3 - odpowiedzi na tablice 22-25 +
+a4 - odpowiedzi na tablice 22-25 (ale inne) +
+a5 - wszystkie poprawne odpowiedzi +
+
+Właśności wyjściowe (ay): +
+a6 - monochromatyzm +
+a7 - zaburzenia czerwonego/zielonego +
+a8 - protanopia +
+a9 - protanomalia +
+a10 - deuteranopia +
+a11 - deuteranomalia +
+
+Fakty: +
+F1 = a1 => a6 (monochromatyzm) +
+F2 = a2 => a7 (zaburzenia czerwonego/zielonego) +
+F3 = alfa3 => alfa8 v alfay9 (protanopia lub protanomalia) +
+F4 = alfa4 => alfa10 v alfa11 (Deuteranopia lub deuteranomalia) +
+F5 = a5 => -a6 ^ -a7 ^ -a8 ^ -a9 ^ -a10 ^ -a11 +
