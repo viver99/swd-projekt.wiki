@@ -15,6 +15,10 @@ a2 - odpowiedzi na tablice 2-21 +
 a3 - odpowiedzi na tablice 22-25 +
 a4 - odpowiedzi na tablice 22-25 (ale inne) +
 a5 - wszystkie poprawne odpowiedzi +
+a12 - wzorcowe ułożenie testu FM +
+a13 - ułożenie testu FM zgodnie ze wzorcem na protanopię +
+a14 - ułożenie testu FM zgodnie ze wzorcem na deuteranopię +
+a15 - ułożenie testu FM zgodnie ze wzorcem na achromatyzm +
 
 Właśności wyjściowe (ay): +
 a6 - monochromatyzm +
@@ -27,6 +31,11 @@ a11 - deuteranomalia +
 Fakty: +
 F1 = a1 => a6 (monochromatyzm) +
 F2 = a2 => a7 (zaburzenia czerwonego/zielonego) +
-F3 = alfa3 => alfa8 v alfay9 (protanopia lub protanomalia) +
-F4 = alfa4 => alfa10 v alfa11 (Deuteranopia lub deuteranomalia) +
-F5 = a5 => -a6 ^ -a7 ^ -a8 ^ -a9 ^ -a10 ^ -a11 +
+F3 = a3 => a8 v a9 (protanopia lub protanomalia) +
+F4 = a4 => a10 v a11 (Deuteranopia lub deuteranomalia) +
+F5 = a5 => -a6 ^ -a7 ^ -a8 ^ -a9 ^ -a10 ^ -a11 (pacjent dobrze odpowiedział na testy Ishihary) +
+F6 = a12 => -a13 ^ -a14 ^ -a15 (pacjent wzorcowo odpowiedział na test FM) +
+F7 = a12 => -a8 ^ -a10 ^ -a6
+F8 = a13 => a8
+F9 = a14 => a10
+F10 = a15 => a6 ??
