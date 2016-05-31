@@ -20,13 +20,14 @@ a13 - ułożenie testu FM zgodnie ze wzorcem na protanopię +
 a14 - ułożenie testu FM zgodnie ze wzorcem na deuteranopię +
 a15 - ułożenie testu FM zgodnie ze wzorcem na achromatyzm +
 
-Właśności wyjściowe (ay): +
+Własności wyjściowe (ay): +
 a6 - monochromatyzm +
 a7 - zaburzenia czerwonego/zielonego +
 a8 - protanopia +
 a9 - protanomalia +
 a10 - deuteranopia +
 a11 - deuteranomalia +
+a16 - pacjent zdrowy +
 
 Fakty: +
 F1 = -a1 => a6 (monochromatyzm) +
@@ -39,3 +40,5 @@ F7 = a12 => -a8 ^ -a10 ^ -a6 +
 F8 = a13 => a8 +
 F9 = a14 => a10 +
 F10 = a15 => a6 +
+F11 = -a6 ^ -a7 ^ -a8 ^ -a9 ^ -a10 ^ - a11 => a16
+F12 = a5 ^ a12 => a16  
