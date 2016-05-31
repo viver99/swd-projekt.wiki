@@ -29,13 +29,13 @@ a10 - deuteranopia +
 a11 - deuteranomalia +
 
 Fakty: +
-F1 = a1 => a6 (monochromatyzm) +
-F2 = a2 => a7 (zaburzenia czerwonego/zielonego) +
-F3 = a3 => a8 v a9 (protanopia lub protanomalia) +
-F4 = a4 => a10 v a11 (Deuteranopia lub deuteranomalia) +
+F1 = -a1 => a6 (monochromatyzm) +
+F2 = -a2 => a7 (zaburzenia czerwonego/zielonego) +
+F3 = -a3 => a8 v a9 (protanopia lub protanomalia) +
+F4 = -a4 => a10 v a11 (Deuteranopia lub deuteranomalia) +
 F5 = a5 => -a6 ^ -a7 ^ -a8 ^ -a9 ^ -a10 ^ -a11 (pacjent dobrze odpowiedział na testy Ishihary) +
 F6 = a12 => -a13 ^ -a14 ^ -a15 (pacjent wzorcowo odpowiedział na test FM) +
 F7 = a12 => -a8 ^ -a10 ^ -a6 +
 F8 = a13 => a8 +
 F9 = a14 => a10 +
-F10 = a15 => a6 ?? +
+F10 = a15 => a6 +
