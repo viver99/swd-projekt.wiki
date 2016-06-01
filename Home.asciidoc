@@ -11,7 +11,8 @@
 
 Własności wejściowe (au): +
 a1 - poprawne odpowiedzi na tablicę 1 +
-a2 - poprawne odpowiedzi na tablice 2-21 +
+a2 - odpowiedzi na tablice 2-21 wskazujące na brak choroby +
+a17 - odpowiedzi na tablice 2-21 wskazujące na problem z czerwonym/zielonym +
 a3 - odpowiedzi na tablice 22-25 wskazujące na protanopię lub protanomalię +
 a4 - odpowiedzi na tablice 22-25 wskazujące na deuteranopię lub deuteranomalię +
 a5 - wszystkie poprawne odpowiedzi na test Ishihary  +
@@ -45,3 +46,4 @@ F12 = a5 ^ a12 => a16  +
 F13 = a2 => a16 +
 F14 = a16 => -a6 ^ -a7 ^ -a8 ^ -a9 ^ -a10 ^ -a11 +
 F15 = a6 v a7 v a8 v a9 v a10 v a11 v a16 +
+F16 = a17 <=> a7
