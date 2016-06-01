@@ -10,10 +10,10 @@
 
 
 Własności wejściowe (au): +
-a1 - odpowiedzi na tablicę 1 +
-a2 - odpowiedzi na tablice 2-21 +
-a3 - odpowiedzi na tablice 22-25 +
-a4 - odpowiedzi na tablice 22-25 (ale inne) +
+a1 - poprawne odpowiedzi na tablicę 1 +
+a2 - poprawne odpowiedzi na tablice 2-21 +
+a3 - poprawne odpowiedzi na tablice 22-25 +
+a4 - poprawne odpowiedzi na tablice 22-25 (ale inne) +
 a5 - wszystkie poprawne odpowiedzi na test Ishihary+
 a12 - wzorcowe ułożenie testu FM +
 a13 - ułożenie testu FM zgodnie ze wzorcem na protanopię +
